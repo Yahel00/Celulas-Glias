@@ -15,3 +15,14 @@ Video divulgativo en español que explica las células gliales, centrado en las 
 2. Usa el MP4 como base en tu editor de video y graba la narración encima siguiendo el guion de los subtítulos.
 
 El guion completo está dentro de `microglias.html` (un texto por subtítulo), así que para cambiar el texto basta con editar ese archivo.
+
+## El lóbulo temporal
+
+Video divulgativo de 2:45 (1920×1080, 30 fps) sobre el lóbulo temporal: dónde está, funciones de cada hemisferio, área de Wernicke, hipocampo y amígdala, lesiones, conexiones, ondas cerebrales y su relación con el cuerpo. Está en la carpeta `lobulo-temporal/`.
+
+| Archivo | Descripción |
+|---|---|
+| `lobulo-temporal/lobulo_temporal_con_voz.mp4` | Video final con la narración de Yahel. |
+| `lobulo-temporal/lobulo_temporal_con_voz_y_musica.mp4` | El mismo video con música de fondo suave bajo la voz. |
+| `lobulo-temporal/lobulo_temporal_sin_voz.mp4` | Versión sin audio. |
+| `lobulo-temporal/lobulo_temporal.html` | Animación con subtítulos (10 escenas). Se abre en cualquier navegador. |
